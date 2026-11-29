@@ -3,6 +3,8 @@
 Distilled from https://github.com/rohitg00/ai-engineering-from-scratch (MIT), read from `docs/en.md` of each lesson.
 Each entry cites its source path and says what code was or was not read. Treat entries as notes, and open the cited source when exactness matters.
 
+**Start with `knowledge/PLAYBOOK.md`** (12 core laws + decision rules, quality rules and checklists per area). Use the tables below only to reach the detailed entries.
+
 ## Coverage
 | Phase | Lessons | Status | Files |
 |---|---|---|---|
