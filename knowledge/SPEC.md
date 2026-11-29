@@ -26,3 +26,12 @@ Source: <paths>
 
 ## File header
 Start the output file with a 5-10 line "Phase part digest": the main takeaways of this batch and how its lessons relate. Then the entries.
+
+## Verification pass (second reviewer)
+You are an independent verifier, not the author. For your assigned part file:
+1. For EVERY lesson entry, re-read the lesson's `docs/en.md` in full AND all main code files under `code/` in full (Python first; skim TS/Go twins only for differences). Use the Read tool; use offset/limit for long files.
+2. Compare each rule, number, threshold, field/API name, error code, snippet and pitfall in the entry to the source. Fix in place (Edit tool): wrong/unsupported claims, wrong numbers, missing important rules/pitfalls, snippets that do not match the code. Never add anything the source does not say.
+3. Remove or flag as "claim from source, unverified" any vendor/benchmark number you cannot find.
+4. Update each entry's `Source:` line to say exactly which files were read in full.
+5. Append at the end of the file a section `## Verification log` listing per lesson: files fully read, corrections made (or "none"), and any remaining doubts.
+Do not git commit. Final reply: one line with file path, number of corrections.
